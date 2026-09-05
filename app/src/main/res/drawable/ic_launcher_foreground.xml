@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ic_wibuggy fills its own bounds edge to edge (good for the QS tile), but an
+    adaptive icon foreground is masked down to roughly the middle 66dp of the
+    108dp layer, so it has to be inset back in to survive circle and squircle
+    masks and the Android 13+ themed-icon treatment.
+-->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/ic_wibuggy"
+    android:inset="18%" />

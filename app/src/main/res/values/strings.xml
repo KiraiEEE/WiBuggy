@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WiBuggy</string>
+
+    <!-- Quick Settings tile -->
+    <string name="tile_on">On</string>
+    <string name="tile_off">Off</string>
+    <string name="tile_setup">Tap to set up</string>
+
+    <!-- Main screen -->
+    <string name="ready_title">Ready</string>
+    <string name="ready_body">Tap the tile to toggle wireless debugging. Long-press it to open the system settings.</string>
+    <string name="ready_body_no_tile">Add the WiBuggy tile to Quick Settings, then tap it to toggle wireless debugging.</string>
+    <string name="ready_body_add_manually">Pull down Quick Settings, tap Edit, and drag the WiBuggy tile in.</string>
+    <string name="setup_title">One-time setup</string>
+    <string name="setup_body">Plug into a computer and run:</string>
+
+    <string name="action_copy">Copy command</string>
+    <string name="action_add_tile">Add tile</string>
+    <string name="action_open_settings">Wireless debugging settings</string>
+
+    <string name="copied">Copied</string>
+    <string name="tile_add_failed">Add the tile from the Quick Settings edit screen</string>
+    <string name="tile_added">Tile added</string>
+    <string name="settings_unavailable">Couldn\'t open settings on this device</string>
+</resources>

@@ -1,0 +1,4 @@
+# The wrapper script must keep LF endings or it breaks on Linux and macOS.
+gradlew text eol=lf
+*.bat text eol=crlf
+*.jar binary
